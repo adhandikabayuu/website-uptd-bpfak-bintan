@@ -19,7 +19,7 @@
                     @else
                         <img src="{{ asset('img/hero.png') }}"
      alt="Gudang Farmasi UPTD">
-                        <figcaption>Ilustrasi</figcaption>
+                        <figcaption></figcaption>
                     @endif
                 </figure>
             </div>
