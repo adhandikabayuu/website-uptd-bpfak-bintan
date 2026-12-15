@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'url' => ':attribute harus berupa tautan yang valid (diawali http:// atau https://).',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'boolean' => ':attribute tidak valid.',
+    'date' => ':attribute bukan tanggal yang valid.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'not_in' => ':attribute yang dipilih tidak boleh digunakan.',
+    'exists' => ':attribute yang dipilih tidak ditemukan.',
+    'unique' => ':attribute sudah digunakan.',
+    'regex' => 'Format :attribute tidak sesuai.',
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'current_password' => 'Kata sandi saat ini salah.',
+    'image' => ':attribute harus berupa gambar.',
+    'file' => ':attribute harus berupa berkas.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'extensions' => ':attribute harus berekstensi: :values.',
+    'dimensions' => 'Ukuran piksel :attribute terlalu besar.',
+    'uploaded' => ':attribute gagal diunggah. Periksa batas ukuran unggah pada PHP.',
+    'max' => ['string' => ':attribute maksimal :max karakter.', 'numeric' => ':attribute maksimal :max.', 'file' => ':attribute maksimal :max KB.'],
+    'min' => ['string' => ':attribute minimal :min karakter.', 'numeric' => ':attribute minimal :min.'],
+    'password' => ['letters' => ':attribute harus berisi huruf.', 'numbers' => ':attribute harus berisi angka.'],
+];

@@ -1,0 +1,5 @@
+# Berkas unggahan tidak boleh dieksekusi
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar|php\d|cgi|pl|py|html?|svg|js)$">
+    Require all denied
+</FilesMatch>

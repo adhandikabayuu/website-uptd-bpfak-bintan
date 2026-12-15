@@ -1,0 +1,17 @@
+@font-face{font-family:'Jakarta';src:url('../vendor/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');font-weight:200 800;font-display:swap}
+body{font-family:'Jakarta',system-ui,sans-serif;background:#f3f6fa;font-size:.92rem}
+.btn-primary{--bs-btn-bg:#14366b;--bs-btn-border-color:#14366b;--bs-btn-hover-bg:#0b2247;--bs-btn-hover-border-color:#0b2247;--bs-btn-active-bg:#0b2247}
+.samping{background:#0b2247!important;color:#fff}
+@media(min-width:992px){.samping{width:250px;flex:none;min-height:100vh}}
+.samping.offcanvas-lg{--bs-offcanvas-width:260px}
+@media(max-width:991.98px){.samping.offcanvas-lg{background:#0b2247;color:#fff;overflow-y:auto}}
+.merek{display:flex;gap:.6rem;align-items:center;padding:1rem;font-weight:700;border-bottom:1px solid rgba(255,255,255,.12)}
+.samping nav{padding:.75rem}.samping nav h2{font-size:.72rem;color:#8fb3d9;margin:1rem .6rem .3rem;font-weight:700}
+.samping nav a{display:flex;gap:.6rem;align-items:center;color:#d6e4f5;text-decoration:none;padding:.45rem .6rem;border-radius:.5rem}.samping nav a i{width:1.2rem;text-align:center}
+.samping nav a:hover{background:rgba(255,255,255,.08)}.samping nav a.aktif{background:#2673b8;color:#fff}
+.min-w-0{min-width:0}
+.atas{display:flex;gap:.6rem;align-items:center;background:#fff;border-bottom:1px solid #dbe4ee;padding:.7rem 1rem;position:sticky;top:0;z-index:100}.atas h1{font-size:1.1rem;margin:0;font-weight:700;color:#0b2247}
+.statistik{display:flex;gap:.9rem;align-items:center;background:#fff;border:1px solid #dbe4ee;border-radius:.8rem;padding:1rem;text-decoration:none;color:#47566b;height:100%}.statistik i{font-size:1.5rem;color:#2673b8}.statistik b{display:block;font-size:1.5rem;color:#0b2247;line-height:1.1}
+.pratinjau{max-height:140px;max-width:100%;border-radius:.5rem;border:1px solid #dbe4ee}
+.ck-editor__editable{min-height:220px}
+.login{display:flex;min-height:100vh;align-items:center;justify-content:center;background:linear-gradient(135deg,#071a38,#14366b);padding:1rem}.login .card{width:100%;max-width:380px}

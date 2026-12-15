@@ -1,0 +1,1 @@
+<div class="peringatan"><i class="fa-solid fa-triangle-exclamation"></i> <span><strong>Rancangan awal.</strong> Alur dan penjelasan berikut adalah gambaran umum, bukan SOP resmi UPTD. SOP resmi hanya yang tercantum pada bagian “SOP Resmi”.</span></div>
