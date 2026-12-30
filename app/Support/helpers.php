@@ -4,10 +4,10 @@ use Symfony\Component\HtmlSanitizer\HtmlSanitizer;
 use Symfony\Component\HtmlSanitizer\HtmlSanitizerConfig;
 
 if (! function_exists('berkas')) {
-    /** URL berkas unggahan di public/uploads. */
+    /** URL berkas unggahan di storage/app/public/uploads. */
     function berkas(?string $path): ?string
     {
-        return $path ? asset('uploads/'.$path) : null;
+        return $path ? asset('storage/uploads/'.$path) : null;
     }
 }
 
